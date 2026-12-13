@@ -1,3 +1,5 @@
+![Statista API Demo — Vector search over sample market data](.github/cover.png)
+
 ## Statista API Demo
 
 A minimal demo HTTP service providing vector search over mock market statistics.
